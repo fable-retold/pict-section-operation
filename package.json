@@ -1,0 +1,31 @@
+{
+	"name": "pict-section-operation",
+	"version": "0.0.1",
+	"description": "Embeddable Pict view for managing data-mapper Operations (Extraction / Aggregation / Histogram / Intersection): list, edit, run.",
+	"main": "source/Pict-Section-Operation.js",
+	"scripts": {
+		"start": "node source/Pict-Section-Operation.js",
+		"test": "npx quack test"
+	},
+	"license": "MIT",
+	"dependencies": {
+		"pict-view": "^1.0.68"
+	},
+	"devDependencies": {
+		"browser-env": "^3.3.0",
+		"chai": "^4.3.10",
+		"pict": "^1.0.363",
+		"quackage": "^1.1.0"
+	},
+	"mocha": {
+		"spec": "test/Operation_tests.js",
+		"diff": true,
+		"extension": [ "js" ],
+		"package": "./package.json",
+		"reporter": "spec",
+		"slow": "75",
+		"timeout": "10000",
+		"ui": "tdd"
+	}
+}
+
